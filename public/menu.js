@@ -1,0 +1,31 @@
+const menus={
+breakfast:[
+['Off the griddle','', [['Texas French Toast (3)','8.95'],['Pancakes (3)','8.95'],['Blueberry Pancakes (2)','8.50'],['Belgian Waffle with Topping','8.95'],['Stuffed French Toast','9.95'],['Monte Cristo Sandwich','9.95'],['Funnel Cakes','8.95']]],
+['Diner traditions','',[['Two Meat','9.75','2 eggs, 2 bacon strips, 1 sausage patty and toast'],['Aces High','8.95','1 egg, 1 bacon strip, 1 sausage patty and 1 pancake'],["Two’s Are Wild",'12.75','2 eggs, 2 sausage links, 2 bacon strips and 2 French toast slices'],['Two Twenty Two','12.75','2 eggs, 2 sausage patties and 2 pancakes'],['Sausage Gravy','6.45','Served over a split biscuit'],['Breakfast Sandwich','4.95']]],
+['Farm fresh eggs','',[['Two Eggs and Toast','5.25'],['Cheese Omelet','9.95'],['Mushroom Omelet','10.95'],['Veggie Omelet','11.95'],['Western Omelet','11.95'],['Meat Omelet','11.95']]],
+['Sides','',[['Toast – White, Wheat, Rye or Italian','2.25'],['Homemade Toast','2.25'],['English Muffin','2.25'],['Bagel','2.50'],['Bacon, Sausage or Ham','4.95'],['Corned Beef Hash','4.50'],['Home Fries – Small','3.75'],['Home Fries – Large','4.95'],['Bowl of Hot Oatmeal','4.50']]],
+['Drinks','',[['Coffee or Hot Tea','2.25'],['Hot Chocolate','2.75'],['Juice – Orange, Apple, Cranberry, V8 or Tomato','2.65'],['Milk (White or Chocolate)','2.75'],['Lemonade or Iced Tea','2.65'],['Soda','2.65']]]
+],
+lunch:[
+['Sandwiches','Served with chips and a pickle. Any sandwich can be made into a wrap.',[['BLT','8.50'],['Egg Salad','6.95'],['Egg and Olive','7.95'],['Fish Square','8.50'],['Ham and Cheese','8.95'],['Ham Club','10.50'],['Ham Salad','8.50'],['Hoffman Hotdog','5.95'],['Turkey and Cheese','8.95'],['Turkey Club','10.50'],['Reuben','10.50'],["Rachel’s Turkey Reuben",'10.50'],['Philly Cheesesteak','11.50'],['Western','9.95']]],
+['Burger baskets','Served with French fries and a pickle. Deluxe +$1.25.',[['Hamburger','11.95'],['Cheeseburger','12.95'],['Bacon Cheeseburger','13.95'],['Mushroom Swiss Burger','13.95'],['Bluemoon Burger','13.95'],['Cattlemen Burger','14.95'],['Smashburger','14.95']]],
+['All the goods and gravy','Real turkey and beef, served with choice of potato.',[['Hot Turkey Sandwich','12.95'],['Hot Roast Beef Sandwich','12.95']]],
+['Grilled and cheesy','Served with chips and a pickle.',[['Grilled Cheese','6.50'],['Grilled Ham N Cheese','9.50'],['Grilled Tuna Melt','9.50'],['Grilled Cheese and Tomato','7.75'],['Grilled Cheese with Turkey and Tomato','9.95'],['Grilled Cheese with Bacon and Tomato','9.95'],['Grilled Cheese with Turkey and Bacon','10.95']]],
+['Chicken sandwiches','Served with chips and a pickle.',[['Grilled Chicken','9.95'],['Crispy Chicken Patty','9.95'],['Buffalo Chicken Patty','9.95'],['Chicken Cordon Bleu','10.95'],['Chicken Parmesan','10.95']]],
+['Fried sides','',[['French Fries (Regular or Fresh Cut) – Small','3.45'],['French Fries – Large','4.95'],['Potato Skins','3.95'],['Onion Rings','4.95'],['Sweet Potato Fries','5.25'],['Curly Fries','5.25'],['Sidewinder Fries','5.25'],['Sour Cream and Chive Fries','5.25']]],
+['Drinks','',[['Coffee or Hot Tea','2.25'],['Hot Chocolate','2.75'],['Juice – Orange, Apple, Cranberry, V8 or Tomato','2.65'],['Milk (White or Chocolate)','2.75'],['Lemonade or Iced Tea','2.65'],['Soda','2.65']]]
+],
+dinner:[
+['Baskets','All baskets served with French fries and sauce.',[['Chicken Nuggets','9.95'],['Chicken Tenders','10.95'],['Buffalo Tenders','12.95'],['Shrimp','10.95'],['Clam Strip','10.95']]],
+['Appetizers','',[['Mozzarella Sticks','5.95'],['Boneless Wings','6.95'],['Breaded Mushrooms','5.95'],['Breaded Cauliflower','5.95'],['Loaded Fries','7.95'],['Broccoli Cheddar Bites','5.95'],['Sweet Corn Bites','5.95'],['Mac and Cheese Bites','5.95'],['Bavarian Pretzel Logs','9.95'],['Chicken Cordon Bleu Balls','5.95']]],
+['Dinners','Includes bread, vegetable and a choice of potato. Add a tossed salad +$2.00.',[['Roast Turkey','14.95'],['Roast Beef','14.95'],['Ham Steak','14.95'],['Hamburg Steak','14.95'],['Fried Shrimp','14.95'],['Fried Scallops','14.95'],['Fried Chicken','14.95']]],
+['Fresh salads','',[['Tossed Salad','4.95'],['Crispy Chicken Salad','10.95'],['Grilled Chicken Salad','10.95'],['Chef Salad','12.95'],['Buffalo Chicken Salad','12.95']]],
+['Sides','',[['Vegetable','3.50'],['Applesauce','3.50'],['Cottage Cheese','3.75'],['Coleslaw','3.95'],['Macaroni or Potato Salad','4.50']]],
+['Homemade soup','Ask your server.',[['Cup','3.95'],['Bowl','5.95']]],
+['Desserts','Check our dessert board for more.',[['Homemade Pie Slice','3.95'],['Strawberry Shortcake','4.95']]]
+]};
+const notes={breakfast:'Breakfast served until 11 AM weekdays and noon weekends.',lunch:'Classic diner sandwiches, burgers, sides and more.',dinner:'Daily specials seven days a week. Thursday is Italian Day and Friday is Fish Fry.'};
+const file={breakfast:'breakfast.webp',lunch:'lunch.png',dinner:'dinner.webp'};
+function choose(key,scroll){document.querySelectorAll('[data-tab]').forEach(btn=>btn.setAttribute('aria-selected',String(btn.dataset.tab===key)));document.getElementById('menu-note').textContent=notes[key];document.getElementById('original-menu').href='assets/'+file[key];document.getElementById('menu-items').innerHTML=menus[key].map(([title,note,items])=>'<section class="menu-group"><h4>'+title+'</h4>'+(note?'<p class="group-note">'+note+'</p>':'')+items.map(([name,price,detail])=>'<div class="item"><span>'+name+(detail?'<small>'+detail+'</small>':'')+'</span><strong>$'+price+'</strong></div>').join('')+'</section>').join('');if(scroll)document.getElementById('full-menu').scrollIntoView({behavior:'smooth',block:'start'});}
+document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>choose(btn.dataset.tab,false)));document.querySelectorAll('[data-select]').forEach(btn=>btn.addEventListener('click',()=>choose(btn.dataset.select,true)));choose('breakfast',false);
+const hamburger=document.querySelector('.hamburger'),nav=document.querySelector('#nav');hamburger.addEventListener('click',()=>{const active=nav.classList.toggle('open');hamburger.setAttribute('aria-expanded',String(active));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');hamburger.setAttribute('aria-expanded','false');}));
